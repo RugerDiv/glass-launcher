@@ -1,0 +1,8 @@
+.gradle/
+.toolchain/
+local.properties
+app/build/
+tools/wallpaper-uploader/__pycache__/
+tools/wallpaper-uploader/.venv/
+*.iml
+screen_*.png
