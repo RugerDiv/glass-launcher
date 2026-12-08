@@ -1,0 +1,28 @@
+Glass Launcher mark
+  Source: user-provided project asset, assets/glass-launcher-mark.png
+  Rights: user's original project material; used with the user's permission.
+
+Inter variable font
+  Source: https://github.com/google/fonts/tree/main/ofl/inter
+  Licence: SIL Open Font Licence 1.1 (OFL); see licenses/Inter-OFL.txt.
+
+JetBrains Mono variable font
+  Source: https://github.com/google/fonts/tree/main/ofl/jetbrainsmono
+  Licence: SIL Open Font Licence 1.1 (OFL); see licenses/JetBrainsMono-OFL.txt.
+
+Kokoro v1.0, English voice af_bella
+  Source: https://huggingface.co/hexgrad/Kokoro-82M
+  Model licence: Apache-2.0. ONNX runtime release:
+  https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0.
+  Runtime: kokoro-onnx, MIT licence; https://github.com/thewh1teagle/kokoro-onnx.
+
+Three.js r170
+  Source: https://github.com/mrdoob/three.js
+  Licence: MIT; used for the original 3D scene.
+
+NumPy, SciPy, and SoundFile
+  Sources: https://numpy.org/, https://scipy.org/, https://python-soundfile.readthedocs.io/
+  Licences: BSD-3-Clause; used to synthesize and mix the original score and effects.
+
+Original interface redraw, 3D display, VFX, score, and sound effects
+  Created for this Glass Launcher ad; no external footage, samples, or third-party artwork used.
