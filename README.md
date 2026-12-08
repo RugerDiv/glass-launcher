@@ -4,9 +4,9 @@ A reversible, separate Android TV launcher with dynamic app/input tiles, Frosted
 
 ## Promo
 
-[![Glass Launcher ad poster](./promo/poster.jpg)](./promo/glass-launcher-cinematic.mp4)
+[![Glass Launcher ad poster](./promo/poster.jpg)](https://rugerd.github.io/glass-launcher/)
 
-[Watch or download the 30-second ad](./promo/glass-launcher-cinematic.mp4) · [English subtitles](./promo/subtitles_en.srt) · [Production credits](./promo/CREDITS.txt)
+[Play the 30-second ad](https://rugerd.github.io/glass-launcher/) · [Download MP4](./promo/glass-launcher-cinematic.mp4) · [English subtitles](./promo/subtitles_en.srt) · [Production credits](./promo/CREDITS.txt)
 
 ## Build
 
