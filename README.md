@@ -2,6 +2,12 @@
 
 A reversible, separate Android TV launcher with dynamic app/input tiles, Frosted/Clear/Blur themes, and a muted looping video background. Google TV and Projectivy remain installed; this project does not select itself as the default Home app.
 
+## Promo
+
+[![Glass Launcher ad poster](./promo/poster.jpg)](./promo/glass-launcher-cinematic.mp4)
+
+[Watch or download the 30-second ad](./promo/glass-launcher-cinematic.mp4) · [English subtitles](./promo/subtitles_en.srt) · [Production credits](./promo/CREDITS.txt)
+
 ## Build
 
 Install JDK 17 and Android SDK Platform 35, then set `JAVA_HOME` and `ANDROID_HOME` to their installation folders. From this folder in PowerShell:
